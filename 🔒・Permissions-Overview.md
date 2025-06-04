@@ -20,4 +20,4 @@ These can be set in each individual claim to control the default permissions for
 Player permissions can be set in each claim; these permissions override the Public Permissions for that player. These include all 11 permissions previously listed, except for `Use TNT`, as it is not possible to detect which player caused the detonation.
 
 ## Global Player Permissions
-Global Player Permissions can be created from the main menu. The permissions you set for a player here are applied to all of your claims, although you can add an override for that player on a specific claim. When viewing the list of Player Permissions on a claim, Globals will also show up and can be edited.
+Global Player Permissions can be created from the main menu. The player permissions set here are applied to all of your claims, although you can add an override for that player on a specific claim. When viewing the list of Player Permissions on a claim, Globals will also show up and can be edited.
